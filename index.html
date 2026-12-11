@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>INTILISH marafoni</title>
+<meta name="claude:search" content="Landing page for INTILISH, a free 21-day habit marathon run through a Telegram bot. Visitors read the eight daily habits with their report windows, the two bonus tasks, the points system, the calendar and FAQ, then register in the bot. Deep navy and gold design with a mountain-and-sunrise illustration and a climber on a 21-step trail.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="INTILISH — 21 kunlik bepul odatlar marafoni. 8 ta odat, 2 ta bonus, ballar, reyting va AI maslahatchi. Start: 14-dekabr.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,500;0,600;0,700;0,800;0,900;1,600;1,900&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion, a confident school poster
+   IDEA the climb: 21 days are 21 steps up the mountain from the logo
+   PICTURE hero mountain with sunrise, a dotted 21-day trail and the climber on it
+   COLOUR navy #0F1E45 ground, gold #F5B21B, mountain blue #2B4C9B, white
+   TYPE Montserrat 900 italic display + Montserrat text
+   LAYOUT laptop: title left, mountain right in a full-bleed navy band; phone: title, picture, button */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1533);--soft:light-dark(#f2f5fb,#122047);--ink:light-dark(#0f1e45,#eef2fb);--mute:light-dark(#4a5470,#aeb8d3);--line:light-dark(#dfe4ef,#24335f);--navy:#0f1e45;--blue:#2b4c9b;--gold:#f5b21b;--golddk:light-dark(#8a5a00,#f5b21b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Montserrat,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.band{padding-block:clamp(44px,6vw,88px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1200px;margin:0 auto}
+h1,h2,h3{margin:0;line-height:1.08;letter-spacing:-.02em}
+h2{font-size:clamp(28px,4vw,44px);font-weight:900;font-style:italic}
+.lead{font-size:18px;color:var(--mute);max-width:62ch;margin:12px 0 0}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 26px;border-radius:14px;background:var(--gold);color:#0f1e45;font-weight:800;font-size:17px;text-decoration:none;white-space:nowrap}
+.btn:hover{background:#ffc53d}.btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.ghost{background:transparent;color:#fff;border:2px solid #ffffff55}.ghost:hover{background:#ffffff14}
+.hero{background:var(--navy);color:#fff;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 20px)}
+nav{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;max-width:1200px;margin:0 auto 28px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:900;font-style:italic;font-size:24px}
+.links{display:flex;gap:22px;font-weight:600;font-size:15px}.links a{text-decoration:none;opacity:.85}.links a:hover{opacity:1;color:var(--gold)}
+.heroin{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:32px;align-items:center;max-width:1200px;margin:0 auto}
+.hero h1{font-size:clamp(36px,4.6vw,58px);font-weight:900;font-style:italic}
+.hero h1 b{color:var(--gold);font-weight:900}
+.hero p{font-size:19px;color:#dce3f2;margin:18px 0 26px;max-width:34ch}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.date{display:inline-block;margin-bottom:18px;padding:8px 14px;border-radius:999px;background:#1b2e63;font-weight:700;font-size:15px}
+.art{position:relative;aspect-ratio:600/430}.art svg{position:absolute;inset:0;width:100%;height:100%}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:#24335f;border-radius:18px;overflow:hidden;max-width:1200px;margin:40px auto 0}
+.facts div{background:#16285a;padding:18px 20px}.facts b{display:block;font-size:30px;font-weight:900;color:var(--gold);line-height:1.1}.facts span{font-size:14px;color:#dce3f2}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:32px}
+.card{background:var(--soft);border-radius:18px;padding:20px;display:flex;flex-direction:column;gap:10px}
+.card .top{display:flex;justify-content:space-between;align-items:center}
+.card .n{font-weight:900;font-size:22px;color:var(--golddk)}
+.card h3{font-size:19px;font-weight:800}
+.card p{margin:0;font-size:15px;color:var(--mute)}
+.when{margin-top:auto;display:flex;flex-wrap:wrap;gap:6px;font-size:13px;font-weight:700}
+.when span{padding:5px 10px;border-radius:8px;background:var(--bg);border:1px solid var(--line);white-space:nowrap}
+.ico{width:34px;height:34px;color:var(--golddk)}
+.bonus{display:grid;grid-template-columns:auto minmax(0,1fr) minmax(0,1fr);gap:16px;align-items:stretch;margin-top:16px;border:3px solid var(--gold);border-radius:18px;padding:18px}
+.bonus .lab{display:flex;flex-direction:column;justify-content:center;padding-right:8px;font-weight:900;font-size:24px;color:var(--golddk)}.bonus .lab small{font-size:15px}
+.bonus .card{background:transparent;padding:4px 0}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:start}
+.steps{list-style:none;padding:0;margin:28px 0 0;display:grid;gap:18px;counter-reset:s}
+.steps li{display:grid;grid-template-columns:48px minmax(0,1fr);gap:16px;align-items:start;counter-increment:s}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:var(--navy);color:var(--gold);font-weight:900;font-size:20px}
+:root[data-theme=dark] .steps li::before{background:#1b2e63}
+.steps b{display:block;font-size:18px}.steps span{color:var(--mute)}
+.score{background:var(--soft);border-radius:20px;padding:24px}
+.bar{display:flex;gap:4px;margin:16px 0 8px}.bar i{flex:1;height:34px;border-radius:6px;background:var(--blue)}.bar i.g{background:var(--gold);flex:1}
+.bar i.o{background:transparent;border:2px dashed var(--gold)}
+.legend{display:flex;justify-content:space-between;font-size:13px;color:var(--mute);font-weight:600}
+table{width:100%;border-collapse:collapse;margin-top:18px;font-size:15px}
+td,th{padding:11px 8px;border-bottom:1px solid var(--line);text-align:left}th{font-size:13px;color:var(--mute);font-weight:700}
+td.r,th.r{text-align:right;white-space:nowrap;font-weight:800}
+.levels{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:18px}
+.levels div{border-radius:14px;padding:14px;text-align:center;font-weight:800}.levels small{display:block;font-weight:600;font-size:13px}
+.rules{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:28px}
+.rules div{border-top:3px solid var(--gold);padding-top:14px}.rules b{display:block;font-size:18px;margin-bottom:4px}.rules p{margin:0;color:var(--mute)}
+.navyband{background:var(--navy);color:#fff}
+.navyband .lead{color:#dce3f2}
+.prizes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+.prize{background:#16285a;border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:8px}.prize svg{width:48px;height:48px;color:var(--gold)}.prize b{font-size:20px}.prize span{color:#dce3f2}
+.prize .pl{display:grid;place-items:center;width:52px;height:52px;border-radius:50%;border:3px solid var(--gold);color:var(--gold);font-weight:900;font-size:24px}
+.p1{background:#f5b21b;color:#0f1e45}.p1 .pl{border-color:#0f1e45;color:#0f1e45}.prize.p1 span{color:#0f1e45;font-weight:600}
+.achs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:22px}
+.ach{background:#16285a;border:1px solid #24335f;border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:10px}
+.ach svg{width:34px;height:34px;color:var(--gold)}.ach b{display:block;font-size:16px}.ach span{font-size:13px;color:#c7cfe4}
+@media(max-width:900px){.achs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.prize span{color:#dce3f2}
+.tl{position:relative;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;margin-top:36px}
+.tl::before{content:"";position:absolute;left:0;right:0;top:11px;height:3px;background:var(--line)}
+.tl div{position:relative;padding-top:34px}.tl div::before{content:"";position:absolute;top:0;left:0;width:22px;height:22px;border-radius:50%;background:var(--bg);border:4px solid var(--blue)}
+.tl div.k::before{background:var(--gold);border-color:var(--gold)}
+.tl b{display:block;font-size:17px;white-space:nowrap}.tl span{font-size:14px;color:var(--mute)}
+details{border-bottom:1px solid var(--line);padding:16px 0}summary{cursor:pointer;font-weight:800;font-size:18px;list-style:none;display:flex;justify-content:space-between;gap:16px}summary::after{content:"+";color:var(--golddk);font-size:24px;line-height:1}details[open] summary::after{content:"–"}
+details p{margin:10px 0 0;color:var(--mute);max-width:70ch}
+.final{text-align:left;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center}
+.final h2{font-size:clamp(30px,4.4vw,52px)}
+footer{background:#0a1533;color:#aeb8d3;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer a{color:#fff;font-weight:700}
+@media(max-width:900px){.heroin,.split{grid-template-columns:minmax(0,1fr)}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.tl{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:28px}.tl::before{display:none}.prizes{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:720px){.links{display:none}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.bonus{grid-template-columns:minmax(0,1fr)}.final{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.grid,.rules{grid-template-columns:minmax(0,1fr)}.tl{grid-template-columns:repeat(2,minmax(0,1fr))}.levels{grid-template-columns:minmax(0,1fr)}.hero p{font-size:17px}}
+@media(prefers-reduced-motion:no-preference){.climber{animation:bob 2.4s ease-in-out infinite}@keyframes bob{50%{transform:translateY(-3px)}}}
+</style>
+</head>
+<body>
+
+
+<header class="band hero">
+<nav>
+<a class="brand" href="#top" aria-label="INTILISH bosh sahifa"><svg width="46" height="35" viewBox="0 0 300 230" aria-hidden="true"><circle cx="232" cy="122" r="48" fill="#F5B21B"/><polygon points="10,214 190,58 228,96 246,84 294,214" fill="#2B4C9B"/><polygon points="190,58 170,76 183,74 193,88 204,76 216,86" fill="#FFFFFF"/><g fill="#0F1E45" stroke="#0F1E45" stroke-width="4" stroke-linejoin="round"><rect x="95" y="77" width="13" height="25" rx="4" transform="rotate(24 101.5 89.5)"/><polygon points="109.2,79.9 100.6,92.2 105.4,95.8 114.8,84.1"/><circle cx="112.0" cy="82.0" r="3.50"/><circle cx="103.0" cy="94.0" r="3.00"/><polygon points="100.7,92.0 95.3,99.5 98.7,102.5 105.3,96.0"/><circle cx="103.0" cy="94.0" r="3.00"/><circle cx="97.0" cy="101.0" r="2.30"/><circle cx="96" cy="102" r="3.1"/><polygon points="97.0,104.1 85.3,126.8 92.7,131.2 107.0,109.9"/><circle cx="102.0" cy="107.0" r="5.75"/><circle cx="89.0" cy="129.0" r="4.25"/><polygon points="85.0,127.5 78.4,149.0 83.6,151.0 93.0,130.5"/><circle cx="89.0" cy="129.0" r="4.25"/><circle cx="81.0" cy="150.0" r="2.75"/><path d="M74 155 Q75 149 81 148 L89 150 Q92 153 89 155 Z"/><path d="M96 107 Q95 94 107 78 Q114 72 121 78 Q119 92 109 109 Z"/><polygon points="105.3,112.0 124.5,97.8 119.5,90.2 98.7,102.0"/><circle cx="102.0" cy="107.0" r="6.00"/><circle cx="122.0" cy="94.0" r="4.50"/><polygon points="117.5,93.8 118.3,115.9 123.7,116.1 126.5,94.2"/><circle cx="122.0" cy="94.0" r="4.50"/><circle cx="121.0" cy="116.0" r="2.75"/><path d="M115 120 Q115 115 121 114 L130 114 Q133 116 131 119 L118 121 Z"/><polygon points="117.3,76.9 119.3,71.9 114.7,70.1 112.7,75.1"/><circle cx="115.0" cy="76.0" r="2.50"/><circle cx="117.0" cy="71.0" r="2.50"/><ellipse cx="119" cy="65" rx="6.3" ry="7.2" transform="rotate(12 119 65)"/><polygon points="118.2,82.7 129.9,72.3 126.1,67.7 113.8,77.3"/><circle cx="116.0" cy="80.0" r="3.50"/><circle cx="128.0" cy="70.0" r="3.00"/><polygon points="130.8,71.1 136.2,55.9 131.8,54.1 125.2,68.9"/><circle cx="128.0" cy="70.0" r="3.00"/><circle cx="134.0" cy="55.0" r="2.40"/><circle cx="134.5" cy="52.5" r="3.7"/></g><g fill="#FFFFFF"><rect x="95" y="77" width="13" height="25" rx="4" transform="rotate(24 101.5 89.5)"/><polygon points="109.2,79.9 100.6,92.2 105.4,95.8 114.8,84.1"/><circle cx="112.0" cy="82.0" r="3.50"/><circle cx="103.0" cy="94.0" r="3.00"/><polygon points="100.7,92.0 95.3,99.5 98.7,102.5 105.3,96.0"/><circle cx="103.0" cy="94.0" r="3.00"/><circle cx="97.0" cy="101.0" r="2.30"/><circle cx="96" cy="102" r="3.1"/><polygon points="97.0,104.1 85.3,126.8 92.7,131.2 107.0,109.9"/><circle cx="102.0" cy="107.0" r="5.75"/><circle cx="89.0" cy="129.0" r="4.25"/><polygon points="85.0,127.5 78.4,149.0 83.6,151.0 93.0,130.5"/><circle cx="89.0" cy="129.0" r="4.25"/><circle cx="81.0" cy="150.0" r="2.75"/><path d="M74 155 Q75 149 81 148 L89 150 Q92 153 89 155 Z"/><path d="M96 107 Q95 94 107 78 Q114 72 121 78 Q119 92 109 109 Z"/><polygon points="105.3,112.0 124.5,97.8 119.5,90.2 98.7,102.0"/><circle cx="102.0" cy="107.0" r="6.00"/><circle cx="122.0" cy="94.0" r="4.50"/><polygon points="117.5,93.8 118.3,115.9 123.7,116.1 126.5,94.2"/><circle cx="122.0" cy="94.0" r="4.50"/><circle cx="121.0" cy="116.0" r="2.75"/><path d="M115 120 Q115 115 121 114 L130 114 Q133 116 131 119 L118 121 Z"/><polygon points="117.3,76.9 119.3,71.9 114.7,70.1 112.7,75.1"/><circle cx="115.0" cy="76.0" r="2.50"/><circle cx="117.0" cy="71.0" r="2.50"/><ellipse cx="119" cy="65" rx="6.3" ry="7.2" transform="rotate(12 119 65)"/><polygon points="118.2,82.7 129.9,72.3 126.1,67.7 113.8,77.3"/><circle cx="116.0" cy="80.0" r="3.50"/><circle cx="128.0" cy="70.0" r="3.00"/><polygon points="130.8,71.1 136.2,55.9 131.8,54.1 125.2,68.9"/><circle cx="128.0" cy="70.0" r="3.00"/><circle cx="134.0" cy="55.0" r="2.40"/><circle cx="134.5" cy="52.5" r="3.7"/></g></svg>INTILISH</a>
+<div class="links"><a href="#odatlar">Odatlar</a><a href="#ballar">Ballar</a><a href="#qoidalar">Qoidalar</a><a href="#savollar">Savollar</a></div>
+<a class="btn" href="https://t.me/intilish_marafon_bot?start=landing">Qatnashish</a>
+</nav>
+<div class="heroin" id="top">
+<div>
+<span class="date">Start: 14-dekabr, dushanba · Bepul</span>
+<h1>21 kun. 8 odat. <b>Yuqoriga bir qadam</b> har kuni.</h1>
+<p>INTILISH — o'quv markazimizning 21 kunlik odatlar marafoni. Quyoshdan oldin uyg'onamiz, kitob o'qiymiz, telefonni kamroq ushlaymiz va buni birga, guruh bo'lib qilamiz.</p>
+<div class="cta"><a class="btn" href="https://t.me/intilish_marafon_bot?start=landing">Botda ro'yxatdan o'tish</a><a class="btn ghost" href="https://t.me/intilish_marafon">Kanalga obuna</a></div>
+</div>
+<div class="art" role="img" aria-label="Quyosh chiqayotgan tog' va 21 kunlik so'qmoq bo'ylab cho'qqiga chiqayotgan odam">
+<svg viewBox="0 0 600 430" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+<defs><linearGradient id="sun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd35c"/><stop offset="1" stop-color="#f5b21b"/></linearGradient></defs>
+<g stroke="#f5b21b" stroke-width="5" stroke-linecap="round" opacity=".55"><line x1="470" y1="60" x2="470" y2="30"/><line x1="530" y1="84" x2="552" y2="62"/><line x1="410" y1="84" x2="388" y2="62"/><line x1="556" y1="140" x2="586" y2="140"/></g>
+<circle cx="470" cy="150" r="78" fill="url(#sun)"/>
+<path d="M462 8 L470 32 L494 40 L470 48 L462 72 L454 48 L430 40 L454 32 Z" fill="#f5b21b" transform="translate(-140 0)"/>
+<polygon points="240,430 470,250 600,330 600,430" fill="#1b2e63"/>
+<polygon points="0,430 380,100 450,166 490,136 600,262 600,430" fill="#2b4c9b"/>
+<polygon points="380,100 352,126 372,122 386,142 402,124 420,138" fill="#fff"/>
+<path d="M0 418 Q300 372 600 410" stroke="#f5b21b" stroke-width="7" fill="none" stroke-linecap="round"/>
+<g id="trail"></g>
+<g class="climber" transform="translate(54 220) scale(1.5)"><g fill="#0F1E45" stroke="#0F1E45" stroke-width="4" stroke-linejoin="round"><rect x="95" y="77" width="13" height="25" rx="4" transform="rotate(24 101.5 89.5)"/><polygon points="109.2,79.9 100.6,92.2 105.4,95.8 114.8,84.1"/><circle cx="112.0" cy="82.0" r="3.50"/><circle cx="103.0" cy="94.0" r="3.00"/><polygon points="100.7,92.0 95.3,99.5 98.7,102.5 105.3,96.0"/><circle cx="103.0" cy="94.0" r="3.00"/><circle cx="97.0" cy="101.0" r="2.30"/><circle cx="96" cy="102" r="3.1"/><polygon points="97.0,104.1 85.3,126.8 92.7,131.2 107.0,109.9"/><circle cx="102.0" cy="107.0" r="5.75"/><circle cx="89.0" cy="129.0" r="4.25"/><polygon points="85.0,127.5 78.4,149.0 83.6,151.0 93.0,130.5"/><circle cx="89.0" cy="129.0" r="4.25"/><circle cx="81.0" cy="150.0" r="2.75"/><path d="M74 155 Q75 149 81 148 L89 150 Q92 153 89 155 Z"/><path d="M96 107 Q95 94 107 78 Q114 72 121 78 Q119 92 109 109 Z"/><polygon points="105.3,112.0 124.5,97.8 119.5,90.2 98.7,102.0"/><circle cx="102.0" cy="107.0" r="6.00"/><circle cx="122.0" cy="94.0" r="4.50"/><polygon points="117.5,93.8 118.3,115.9 123.7,116.1 126.5,94.2"/><circle cx="122.0" cy="94.0" r="4.50"/><circle cx="121.0" cy="116.0" r="2.75"/><path d="M115 120 Q115 115 121 114 L130 114 Q133 116 131 119 L118 121 Z"/><polygon points="117.3,76.9 119.3,71.9 114.7,70.1 112.7,75.1"/><circle cx="115.0" cy="76.0" r="2.50"/><circle cx="117.0" cy="71.0" r="2.50"/><ellipse cx="119" cy="65" rx="6.3" ry="7.2" transform="rotate(12 119 65)"/><polygon points="118.2,82.7 129.9,72.3 126.1,67.7 113.8,77.3"/><circle cx="116.0" cy="80.0" r="3.50"/><circle cx="128.0" cy="70.0" r="3.00"/><polygon points="130.8,71.1 136.2,55.9 131.8,54.1 125.2,68.9"/><circle cx="128.0" cy="70.0" r="3.00"/><circle cx="134.0" cy="55.0" r="2.40"/><circle cx="134.5" cy="52.5" r="3.7"/></g><g fill="#FFFFFF"><rect x="95" y="77" width="13" height="25" rx="4" transform="rotate(24 101.5 89.5)"/><polygon points="109.2,79.9 100.6,92.2 105.4,95.8 114.8,84.1"/><circle cx="112.0" cy="82.0" r="3.50"/><circle cx="103.0" cy="94.0" r="3.00"/><polygon points="100.7,92.0 95.3,99.5 98.7,102.5 105.3,96.0"/><circle cx="103.0" cy="94.0" r="3.00"/><circle cx="97.0" cy="101.0" r="2.30"/><circle cx="96" cy="102" r="3.1"/><polygon points="97.0,104.1 85.3,126.8 92.7,131.2 107.0,109.9"/><circle cx="102.0" cy="107.0" r="5.75"/><circle cx="89.0" cy="129.0" r="4.25"/><polygon points="85.0,127.5 78.4,149.0 83.6,151.0 93.0,130.5"/><circle cx="89.0" cy="129.0" r="4.25"/><circle cx="81.0" cy="150.0" r="2.75"/><path d="M74 155 Q75 149 81 148 L89 150 Q92 153 89 155 Z"/><path d="M96 107 Q95 94 107 78 Q114 72 121 78 Q119 92 109 109 Z"/><polygon points="105.3,112.0 124.5,97.8 119.5,90.2 98.7,102.0"/><circle cx="102.0" cy="107.0" r="6.00"/><circle cx="122.0" cy="94.0" r="4.50"/><polygon points="117.5,93.8 118.3,115.9 123.7,116.1 126.5,94.2"/><circle cx="122.0" cy="94.0" r="4.50"/><circle cx="121.0" cy="116.0" r="2.75"/><path d="M115 120 Q115 115 121 114 L130 114 Q133 116 131 119 L118 121 Z"/><polygon points="117.3,76.9 119.3,71.9 114.7,70.1 112.7,75.1"/><circle cx="115.0" cy="76.0" r="2.50"/><circle cx="117.0" cy="71.0" r="2.50"/><ellipse cx="119" cy="65" rx="6.3" ry="7.2" transform="rotate(12 119 65)"/><polygon points="118.2,82.7 129.9,72.3 126.1,67.7 113.8,77.3"/><circle cx="116.0" cy="80.0" r="3.50"/><circle cx="128.0" cy="70.0" r="3.00"/><polygon points="130.8,71.1 136.2,55.9 131.8,54.1 125.2,68.9"/><circle cx="128.0" cy="70.0" r="3.00"/><circle cx="134.0" cy="55.0" r="2.40"/><circle cx="134.5" cy="52.5" r="3.7"/></g></g>
+<g font-family="Montserrat,sans-serif" font-weight="800" font-size="16" fill="#fff" style="paint-order:stroke;stroke:#2b4c9b;stroke-width:5px">
+<text x="30" y="372">1-kun</text>
+<text x="300" y="132" fill="#f5b21b" style="stroke:#0f1e45">21-kun</text>
+</g>
+</svg>
+</div>
+</div>
+<div class="facts">
+<div><b>21</b><span>kun davomida</span></div>
+<div><b>8 + 2</b><span>odat va bonus vazifa</span></div>
+<div><b>0 so'm</b><span>qatnashish bepul</span></div>
+<div><b>Top-3</b><span>sovg'a va sertifikat</span></div>
+</div>
+</header>
+
+<section class="band" id="odatlar">
+<div class="wrap">
+<h2>8 ta kunlik odat</h2>
+<p class="lead">Har bir odatning o'z hisobot vaqti bor. Vaqtida yuborilgan hisobotga bot avtomatik 10 ball qo'shadi.</p>
+<div class="grid" id="habits"></div>
+<div class="bonus">
+<div class="lab">BONUS<small>+10 ball</small></div>
+<div class="card"><div class="top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="ico"><circle cx="9" cy="8" r="3"/><path d="M3 20a6 6 0 0 1 12 0"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14a5 5 0 0 1 5 6"/></svg></div><h3>Yangi tanish orttirish</h3><p>Yangi odam bilan tanishib, u haqida 5 ta fakt bilib oling.</p><div class="when"><span>04:00–23:59</span><span>Matn</span></div></div>
+<div class="card"><div class="top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="ico"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4M7 9l3 2-3 2"/></svg></div><h3>Haftalik master klass</h3><p>Haftada bir marta markazdagi master klassda qatnashing.</p><div class="when"><span>Master klass kuni</span><span>Rasm</span></div></div>
+</div>
+</div>
+</section>
+
+<section class="band" id="ballar" style="background:var(--soft)">
+<div class="wrap split">
+<div>
+<h2>Qanday ishlaydi</h2>
+<ol class="steps">
+<li><div><b>Botda ro'yxatdan o'ting</b><span>Ism, telefon va guruhingizni kiriting. Start oldidan botni sinab ko'rishingiz mumkin.</span></div></li>
+<li><div><b>Har bir odatni o'z vaqtida belgilang</b><span>Rasm, skrinshot yoki qisqa matn yuboring. Ertalabgi odatlar 12:00 gacha, kechkilari 19:00 dan keyin.</span></div></li>
+<li><div><b>Ballar avtomatik yoziladi</b><span>Shaxsiy va umumiy reyting, guruhingizning o'rni botda doim ko'rinib turadi.</span></div></li>
+<li><div><b>Qiyin bo'lsa, AI maslahatchidan so'rang</b><span>Erta turish, kitob tanlash yoki motivatsiya bo'yicha bugunoq qilsa bo'ladigan bitta aniq qadamni aytadi.</span></div></li>
+</ol>
+</div>
+<div class="score">
+<h3 style="font-size:22px;font-weight:900">Bir kunlik ball</h3>
+<div class="bar" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="g"></i><i class="o"></i></div>
+<div class="legend"><span>8 odat × 10</span><span>to'liq kun +10</span><span>bonus +10</span></div>
+<table>
+<thead><tr><th>Nima uchun</th><th class="r">Ball</th></tr></thead>
+<tbody>
+<tr><td>Har bir asosiy odat</td><td class="r">+10</td></tr>
+<tr><td>To'liq kun: 8/8 odat bajarilsa</td><td class="r">+10</td></tr>
+<tr><td>Yangi tanish (kuniga 1 marta)</td><td class="r">+10</td></tr>
+<tr><td>Master klass (haftada 1 marta)</td><td class="r">+10</td></tr>
+<tr><td>Kuniga eng ko'pi (bonussiz)</td><td class="r">90</td></tr>
+</tbody>
+</table>
+<p style="margin:16px 0 0;font-size:15px;color:var(--mute)">Ballar umumiy reytingni belgilaydi. Sovg'a va sertifikat top-3 talikka beriladi.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="band" id="qoidalar">
+<div class="wrap">
+<h2>Qoidalar</h2>
+<div class="rules">
+<div><b>Har bir odat — o'z vaqtida</b><p>Hisobot vaqti o'tib ketsa, o'sha kuni bu odatga ball berilmaydi.</p></div>
+<div><b>Ketma-ket 3 kun — chiqish</b><p>3 kun ketma-ket birorta ham hisobot yubormagan ishtirokchi marafondan chiqadi. Bot 1 va 2-kunlari eslatadi.</p></div>
+<div><b>Halollik — asosiy shart</b><p>Bajarilmagan odat belgilanmaydi. Rasm va skrinshotlar shu kunniki bo'lishi kerak.</p></div>
+<div><b>Quyosh — budilnik</b><p>Bot har tongda Toshkent bo'yicha quyosh chiqish vaqtini yuboradi. Dekabrda bu taxminan 07:50.</p></div>
+</div>
+</div>
+</section>
+
+<section class="band navyband">
+<div class="wrap">
+<h2>Mukofotlar</h2>
+<p class="lead">Sovg'a va sertifikat umumiy reytingdagi eng yuqori uch ishtirokchiga beriladi va markazda topshiriladi.</p>
+<div class="prizes">
+<div class="prize p1"><span class="pl">1</span><b>1-o'rin</b><span>Sovg'a va sertifikat</span></div>
+<div class="prize"><span class="pl">2</span><b>2-o'rin</b><span>Sovg'a va sertifikat</span></div>
+<div class="prize"><span class="pl">3</span><b>3-o'rin</b><span>Sovg'a va sertifikat</span></div>
+</div>
+<h3 style="font-size:26px;font-weight:900;font-style:italic;margin-top:48px">Botdagi yutuqlar</h3>
+<p class="lead" style="margin-top:8px">Har bir ishtirokchi yo'l davomida nishonlar yig'adi. Ular botdagi profilingizda ko'rinadi.</p>
+<div class="achs"><div class="ach"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></svg><div><b>Birinchi qadam</b><span>Birinchi hisobotni topshiring</span></div></div><div class="ach"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><div><b>Mukammal kun</b><span>Barcha vazifalarni bajaring</span></div></div><div class="ach"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22c4 0 7-3 7-7 0-4-3-6-4-10-2 2-3 4-3 6-1-1-2-2-2-4-3 3-5 5-5 8 0 4 3 7 7 7z"/></svg><div><b>3 kunlik seriya</b><span>3 kun ketma-ket faol bo'ling</span></div></div><div class="ach"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg><div><b>500 ball</b><span>500 ball to'plang</span></div></div><div class="ach"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M10 14h2v4"/></svg><div><b>7 kunlik seriya</b><span>Bir hafta uzluksiz</span></div></div><div class="ach"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14A8 8 0 1 1 10 4a6 6 0 0 0 10 10z"/></svg><div><b>Uyqu nazorati</b><span>7 kun uyqu va kayfiyatni kiriting</span></div></div><div class="ach"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12l3 6-9 12L3 9z"/><path d="M3 9h18M9 3l3 18M15 3l-3 18"/></svg><div><b>1000 ball</b><span>1000 ball to'plang</span></div></div><div class="ach"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="15" r="6"/><path d="M8 3l4 6 4-6"/><path d="M12 12.5l.9 1.8 2 .3-1.4 1.4.3 2-1.8-1-1.8 1 .3-2-1.4-1.4 2-.3z"/></svg><div><b>10 mukammal kun</b><span>10 marta barcha vazifalar</span></div></div><div class="ach"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 15c-1 1-2 4-2 6 2 0 5-1 6-2"/><path d="M9 15l-3-3c2-5 6-9 13-9 0 7-4 11-9 13z"/><circle cx="15" cy="9" r="2"/></svg><div><b>30 kunlik seriya</b><span>Bir oy uzluksiz</span></div></div><div class="ach"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8l4 4 5-7 5 7 4-4-2 11H5z"/></svg><div><b>Chempion</b><span>5000 ball to'plang</span></div></div></div>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap">
+<h2>Marafon taqvimi</h2>
+<div class="tl">
+<div class="k"><b>14-dekabr</b><span>Start, 1-kun</span></div>
+<div><b>20-dekabr</b><span>1-hafta reytingi</span></div>
+<div><b>27-dekabr</b><span>2-hafta reytingi</span></div>
+<div><b>31-dek – 1-yan</b><span>Yangi yil, 18–19-kunlar</span></div>
+<div class="k"><b>3-yanvar</b><span>21-kun, final</span></div>
+<div><b>4–5-yanvar</b><span>Taqdirlash markazda</span></div>
+</div>
+</div>
+</section>
+
+<section class="band" id="savollar" style="background:var(--soft)">
+<div class="wrap split">
+<div><h2>Ko'p so'raladigan savollar</h2><p class="lead">Javob topa olmasangiz, kanalimizda so'rang.</p></div>
+<div>
+<details open><summary>Qatnashish pullikmi?</summary><p>Yo'q, marafon to'liq bepul. Telegram akkaunt yetarli.</p></details>
+<details><summary>Kimlar qatnasha oladi?</summary><p>O'quv markazimiz o'quvchilari. Ro'yxatdan o'tishda guruhingizni tanlaysiz, guruhlar o'zaro bellashadi.</p></details>
+<details><summary>Bir kun o'tkazib yuborsam nima bo'ladi?</summary><p>O'sha kunga ball olmaysiz, ertasi kuni davom etasiz. Faqat ketma-ket 3 kun umuman hisobot yubormasangiz, marafondan chiqasiz.</p></details>
+<details><summary>Hisobotni qanday yuboraman?</summary><p>Botdagi "Hisobot yuborish" tugmasini bosing va odatni tanlang. Ba'zilariga jonli rasm, ba'zilariga skrinshot yoki qisqa matn kerak — bot o'zi so'raydi.</p></details>
+<details><summary>Start oldidan to'plagan ballarim qoladimi?</summary><p>Yo'q. Dushanbagacha bot sinov rejimida ishlaydi, 14-dekabr kuni hammaning bali 0 dan boshlanadi.</p></details>
+<details><summary>Sertifikat kimlarga beriladi?</summary><p>Sovg'a va sertifikat faqat umumiy reytingdagi top-3 ga beriladi. Qolganlar botda yutuqlar yig'adi.</p></details>
+<details><summary>AI maslahatchi nima qiladi?</summary><p>Odatlar, erta turish, kitob tanlash va motivatsiya bo'yicha savollarga o'zbek tilida qisqa javob beradi.</p></details>
+</div>
+</div>
+</section>
+
+<section class="band navyband">
+<div class="wrap final">
+<h2>Bugungi harakat — ertangi natija.</h2>
+<a class="btn" href="https://t.me/intilish_marafon_bot?start=landing">Ro'yxatdan o'tish</a>
+</div>
+</section>
+
+<footer class="band" style="padding-block:28px">
+<div class="wrap">
+<span>© INTILISH · 21 kunlik odatlar marafoni</span>
+<span>Bot: <a href="https://t.me/intilish_marafon_bot">@intilish_marafon_bot</a> · Kanal: <a href="https://t.me/intilish_marafon">@intilish_marafon</a></span>
+</div>
+</footer>
+
+<script>
+{
+const I={
+sun:'<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>',
+cup:'<path d="M5 9h12v5a5 5 0 0 1-5 5h-2a5 5 0 0 1-5-5z"/><path d="M17 11h2a2 2 0 0 1 0 4h-2"/><path d="M9 3c0 2 2 2 2 4M13 3c0 2 2 2 2 4"/>',
+heart:'<path d="M12 20C4 14 2 10 2 7a5 5 0 0 1 10-1 5 5 0 0 1 10 1c0 3-2 7-10 13z"/>',
+steps:'<ellipse cx="8" cy="8" rx="3" ry="5"/><ellipse cx="16" cy="15" rx="3" ry="5"/>',
+plan:'<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8.5 9l1.5 1.5L13 7.5M8.5 15h7"/>',
+phone:'<rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/>',
+book:'<path d="M2 5h7a3 3 0 0 1 3 3v12a2 2 0 0 0-2-2H2z"/><path d="M22 5h-7a3 3 0 0 0-3 3v12a2 2 0 0 1 2-2h8z"/>',
+moon:'<path d="M20 14A8 8 0 1 1 10 4a6 6 0 0 0 10 10z"/>'};
+const H=[
+['sun',"Quyoshdan oldin uyg'onish","Quyosh chiqishidan oldin turing.","03:00 — quyosh chiqishigacha","Jonli rasm"],
+['cup',"Iliq suv","Uyg'ongach 1–2 stakan iliq suv iching.","04:00–12:00","Jonli rasm"],
+['heart',"Yaxshilik qilish","Kimgadir bitta yaxshilik qiling.","04:00–23:59","Matn"],
+['steps',"Qadam","Kamida 1000 qadam yuring.","08:00–23:59","Skrinshot"],
+['plan',"Kun rejasi","Kun uchun 3 ta asosiy vazifani yozing.","04:00–12:00","Matn"],
+['phone',"Telefondan parhez","Telefondan kuniga ko'pi bilan 4 soat foydalaning.","19:00–23:59","Ekran vaqti"],
+['book',"Kitob","1 bet o'qing yoki 5 daqiqa audio kitob tinglang.","04:00–23:59","Rasm yoki skrinshot"],
+['moon',"Kun tahlili","Kechqurun 3 savolga javob yozing.","19:00–23:59","Matn"]];
+const svg=k=>'<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+I[k]+'</svg>';
+document.getElementById('habits').innerHTML=H.map((h,i)=>'<div class="card"><div class="top">'+svg(h[0])+'<span class="n">0'+(i+1)+'</span></div><h3>'+h[1]+'</h3><p>'+h[2]+'</p><div class="when"><span>'+h[3]+'</span><span>'+h[4]+'</span></div></div>').join('');
+const t=document.getElementById('trail');let d='';
+for(let i=0;i<21;i++){const x=34+i*(366-34)/20,y=430-0.868*x-14;d+='<circle cx="'+x.toFixed(1)+'" cy="'+y.toFixed(1)+'" r="'+(i==20?7:4.5)+'" fill="'+(i<9?'#f5b21b':'#ffffff')+'" opacity="'+(i<9?1:.75)+'"/>'}
+t.innerHTML=d;
+}
+</script>
+
+</body>
+</html>
