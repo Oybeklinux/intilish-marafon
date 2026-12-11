@@ -83,6 +83,10 @@ td.r,th.r{text-align:right;white-space:nowrap;font-weight:800}
 .ach svg{width:34px;height:34px;color:var(--gold)}.ach b{display:block;font-size:16px}.ach span{font-size:13px;color:#c7cfe4}
 @media(max-width:900px){.achs{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .prize span{color:#dce3f2}
+.afters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+.after{background:var(--soft);border-radius:18px;padding:24px;display:flex;flex-direction:column;gap:10px}
+.after svg{width:40px;height:40px;color:var(--golddk)}.after b{font-size:20px;font-weight:800}.after p{margin:0;color:var(--mute)}
+@media(max-width:720px){.afters{grid-template-columns:minmax(0,1fr)}}
 .tl{position:relative;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;margin-top:36px}
 .tl::before{content:"";position:absolute;left:0;right:0;top:11px;height:3px;background:var(--line)}
 .tl div{position:relative;padding-top:34px}.tl div::before{content:"";position:absolute;top:0;left:0;width:22px;height:22px;border-radius:50%;background:var(--bg);border:4px solid var(--blue)}
@@ -203,15 +207,23 @@ footer a{color:#fff;font-weight:700}
 <section class="band navyband">
 <div class="wrap">
 <h2>Mukofotlar</h2>
-<p class="lead">Sovg'a va sertifikat umumiy reytingdagi eng yuqori uch ishtirokchiga beriladi va markazda topshiriladi.</p>
+<p class="lead">Mukofotlar umumiy reytingdagi eng yuqori uch ishtirokchiga beriladi va markazda topshiriladi.</p>
 <div class="prizes">
-<div class="prize p1"><span class="pl">1</span><b>1-o'rin</b><span>Sovg'a va sertifikat</span></div>
+<div class="prize p1"><span class="pl">1</span><b>1-o'rin</b><span>Najot Ta'lim jamoasi bilan toqqa chiqish va sertifikat</span></div>
 <div class="prize"><span class="pl">2</span><b>2-o'rin</b><span>Sovg'a va sertifikat</span></div>
 <div class="prize"><span class="pl">3</span><b>3-o'rin</b><span>Sovg'a va sertifikat</span></div>
 </div>
 <h3 style="font-size:26px;font-weight:900;font-style:italic;margin-top:48px">Botdagi yutuqlar</h3>
 <p class="lead" style="margin-top:8px">Har bir ishtirokchi yo'l davomida nishonlar yig'adi. Ular botdagi profilingizda ko'rinadi.</p>
 <div class="achs"><div class="ach"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></svg><div><b>Birinchi qadam</b><span>Birinchi hisobotni topshiring</span></div></div><div class="ach"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><div><b>Mukammal kun</b><span>Barcha vazifalarni bajaring</span></div></div><div class="ach"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22c4 0 7-3 7-7 0-4-3-6-4-10-2 2-3 4-3 6-1-1-2-2-2-4-3 3-5 5-5 8 0 4 3 7 7 7z"/></svg><div><b>3 kunlik seriya</b><span>3 kun ketma-ket faol bo'ling</span></div></div><div class="ach"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg><div><b>500 ball</b><span>500 ball to'plang</span></div></div><div class="ach"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M10 14h2v4"/></svg><div><b>7 kunlik seriya</b><span>Bir hafta uzluksiz</span></div></div><div class="ach"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14A8 8 0 1 1 10 4a6 6 0 0 0 10 10z"/></svg><div><b>Uyqu nazorati</b><span>7 kun uyqu va kayfiyatni kiriting</span></div></div><div class="ach"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12l3 6-9 12L3 9z"/><path d="M3 9h18M9 3l3 18M15 3l-3 18"/></svg><div><b>1000 ball</b><span>1000 ball to'plang</span></div></div><div class="ach"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="15" r="6"/><path d="M8 3l4 6 4-6"/><path d="M12 12.5l.9 1.8 2 .3-1.4 1.4.3 2-1.8-1-1.8 1 .3-2-1.4-1.4 2-.3z"/></svg><div><b>10 mukammal kun</b><span>10 marta barcha vazifalar</span></div></div><div class="ach"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 15c-1 1-2 4-2 6 2 0 5-1 6-2"/><path d="M9 15l-3-3c2-5 6-9 13-9 0 7-4 11-9 13z"/><circle cx="15" cy="9" r="2"/></svg><div><b>30 kunlik seriya</b><span>Bir oy uzluksiz</span></div></div><div class="ach"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8l4 4 5-7 5 7 4-4-2 11H5z"/></svg><div><b>Chempion</b><span>5000 ball to'plang</span></div></div></div>
+</div>
+</section>
+
+<section class="band" id="keyin">
+<div class="wrap">
+<h2>Marafondan keyin nima bo'ladi?</h2>
+<p class="lead">21 kun — bu faqat boshlanish.</p>
+<div class="afters"><div class="after"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20a6 6 0 0 1 12 0"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14a5 5 0 0 1 5 6"/></svg><b>Bir jamoa bo'lib qolamiz</b><p>Marafonni oxirigacha yetkazganlar bilan bitta jamoa bo'lib, bir-birimizni qo'llab-quvvatlashda davom etamiz.</p></div><div class="after"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-3-6.7"/><path d="M21 4v5h-5"/></svg><b>Marafon doimiy bo'ladi</b><p>INTILISH bir martalik emas: marafonlar muntazam ravishda davom etadi, odatlar esa mustahkamlanadi.</p></div><div class="after"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 20L9 8l4 6 3-4 6 10z"/></svg><b>Oflayn tadbirlar</b><p>Birgalikda jonli uchrashuvlar, sayohatlar va tadbirlar o'tkazamiz.</p></div></div>
 </div>
 </section>
 
@@ -239,6 +251,7 @@ footer a{color:#fff;font-weight:700}
 <details><summary>Hisobotni qanday yuboraman?</summary><p>Botdagi "Hisobot yuborish" tugmasini bosing va odatni tanlang. Ba'zilariga jonli rasm, ba'zilariga skrinshot yoki qisqa matn kerak — bot o'zi so'raydi.</p></details>
 <details><summary>Start oldidan to'plagan ballarim qoladimi?</summary><p>Yo'q. Dushanbagacha bot sinov rejimida ishlaydi, 14-dekabr kuni hammaning bali 0 dan boshlanadi.</p></details>
 <details><summary>Sertifikat kimlarga beriladi?</summary><p>Sovg'a va sertifikat faqat umumiy reytingdagi top-3 ga beriladi. Qolganlar botda yutuqlar yig'adi.</p></details>
+<details><summary>Marafon tugagach nima bo'ladi?</summary><p>Oxirigacha yetganlar bir jamoa bo'lib qoladi: marafonlar muntazam davom etadi va birgalikda oflayn tadbirlar o'tkaziladi.</p></details>
 <details><summary>AI maslahatchi nima qiladi?</summary><p>Odatlar, erta turish, kitob tanlash va motivatsiya bo'yicha savollarga o'zbek tilida qisqa javob beradi.</p></details>
 </div>
 </div>
