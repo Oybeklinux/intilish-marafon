@@ -87,6 +87,18 @@ td.r,th.r{text-align:right;white-space:nowrap;font-weight:800}
 .after{background:var(--soft);border-radius:18px;padding:24px;display:flex;flex-direction:column;gap:10px}
 .after svg{width:40px;height:40px;color:var(--golddk)}.after b{font-size:20px;font-weight:800}.after p{margin:0;color:var(--mute)}
 @media(max-width:720px){.afters{grid-template-columns:minmax(0,1fr)}}
+.place{background:#16285a;border:1px solid #24335f;border-radius:20px;padding:22px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:22px;align-items:center;margin-top:18px}
+.place.gold{border:3px solid var(--gold)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.two .place{grid-template-columns:minmax(0,1fr);align-items:start}
+.pinfo{display:flex;gap:16px;align-items:flex-start}.pinfo b{display:block;font-size:24px;font-weight:900;font-style:italic;margin-bottom:6px}
+.pinfo ul{margin:0;padding-left:18px;color:#dce3f2;display:grid;gap:4px}.pinfo strong{color:var(--gold)}
+.place .pl{flex:0 0 auto;display:grid;place-items:center;width:52px;height:52px;border-radius:50%;border:3px solid var(--gold);color:var(--gold);font-weight:900;font-size:24px}
+.place.gold .pl{background:var(--gold);color:#0f1e45}
+.gal{display:grid;gap:10px}.g4{grid-template-columns:repeat(4,minmax(0,1fr))}.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.gal figure{margin:0}.gal img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:12px;background:#0f1e45}
+.gal figcaption{font-size:12px;color:#c7cfe4;margin-top:6px;line-height:1.3}
+@media(max-width:900px){.place{grid-template-columns:minmax(0,1fr)}.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.g4{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .tl{position:relative;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;margin-top:36px}
 .tl::before{content:"";position:absolute;left:0;right:0;top:11px;height:3px;background:var(--line)}
 .tl div{position:relative;padding-top:34px}.tl div::before{content:"";position:absolute;top:0;left:0;width:22px;height:22px;border-radius:50%;background:var(--bg);border:4px solid var(--blue)}
@@ -144,7 +156,7 @@ footer a{color:#fff;font-weight:700}
 <div><b>21</b><span>kun davomida</span></div>
 <div><b>8 + 2</b><span>odat va bonus vazifa</span></div>
 <div><b>0 so'm</b><span>qatnashish bepul</span></div>
-<div><b>Top-3</b><span>sovg'a va sertifikat</span></div>
+<div><b>10</b><span>ishtirokchi taqdirlanadi</span></div>
 </div>
 </header>
 
@@ -207,11 +219,28 @@ footer a{color:#fff;font-weight:700}
 <section class="band navyband">
 <div class="wrap">
 <h2>Mukofotlar</h2>
-<p class="lead">Mukofotlar umumiy reytingdagi eng yuqori uch ishtirokchiga beriladi va markazda topshiriladi.</p>
-<div class="prizes">
-<div class="prize p1"><span class="pl">1</span><b>1-o'rin</b><span>Najot Ta'lim jamoasi bilan toqqa chiqish va sertifikat</span></div>
-<div class="prize"><span class="pl">2</span><b>2-o'rin</b><span>Sovg'a va sertifikat</span></div>
-<div class="prize"><span class="pl">3</span><b>3-o'rin</b><span>Sovg'a va sertifikat</span></div>
+<p class="lead">Top-3 talik va marafonni oxirigacha yetkazgan 7 ishtirokchi taqdirlanadi. Mukofotlar markazda topshiriladi.</p>
+<div class="place gold">
+<div class="pinfo"><span class="pl">1</span><div><b>1-o'rin</b>
+<ul><li><strong>Najot Ta'lim jamoasi bilan toqqa chiqish</strong></li><li>Qo'l soati</li><li>Najot Ta'lim futbolkasi</li><li>"Ong osti kuchi" kitobi</li><li>Bloknot</li><li>Sertifikat</li></ul></div></div>
+<div class="gal g4"><figure><img src="img/sovgalar/1-soat.jpg" alt="Qo'l soati" loading="lazy" width="640" height="640"><figcaption>Qo'l soati</figcaption></figure><figure><img src="img/sovgalar/1-futbolka.jpg" alt="Najot Ta'lim futbolkasi" loading="lazy" width="640" height="640"><figcaption>Najot Ta'lim futbolkasi</figcaption></figure><figure><img src="img/sovgalar/1-ongosti-kuchi.jpg" alt="Ong osti kuchi" loading="lazy" width="640" height="640"><figcaption>Ong osti kuchi</figcaption></figure><figure><img src="img/sovgalar/1-bloknot.jpg" alt="Bloknot" loading="lazy" width="640" height="640"><figcaption>Bloknot</figcaption></figure></div>
+</div>
+<div class="two">
+<div class="place">
+<div class="pinfo"><span class="pl">2</span><div><b>2-o'rin</b>
+<ul><li>"Muvaffaqiyatli insonlarning 7 ko'nikmasi" kitobi</li><li>Najot Ta'lim stakani</li><li>Bloknot</li><li>Sertifikat</li></ul></div></div>
+<div class="gal g3"><figure><img src="img/sovgalar/2-7-konikma.jpg" alt="7 ko'nikma" loading="lazy" width="640" height="640"><figcaption>7 ko'nikma</figcaption></figure><figure><img src="img/sovgalar/2-stakan.jpg" alt="Najot Ta'lim stakani" loading="lazy" width="640" height="640"><figcaption>Najot Ta'lim stakani</figcaption></figure><figure><img src="img/sovgalar/2-bloknot.jpg" alt="Bloknot" loading="lazy" width="640" height="640"><figcaption>Bloknot</figcaption></figure></div>
+</div>
+<div class="place">
+<div class="pinfo"><span class="pl">3</span><div><b>3-o'rin</b>
+<ul><li>"Mahorat" kitobi</li><li>Najot Ta'lim krujkasi</li><li>Bloknot</li><li>Sertifikat</li></ul></div></div>
+<div class="gal g3"><figure><img src="img/sovgalar/3-mahorat.jpg" alt="Mahorat" loading="lazy" width="640" height="640"><figcaption>Mahorat</figcaption></figure><figure><img src="img/sovgalar/3-krujka.jpg" alt="Najot Ta'lim krujkasi" loading="lazy" width="640" height="640"><figcaption>Najot Ta'lim krujkasi</figcaption></figure><figure><img src="img/sovgalar/3-bloknot.jpg" alt="Bloknot" loading="lazy" width="640" height="640"><figcaption>Bloknot</figcaption></figure></div>
+</div>
+</div>
+<div class="place seven">
+<div class="pinfo"><span class="pl">7</span><div><b>Oxirigacha yetgan 7 ishtirokchiga</b>
+<ul><li>"Atom odatlar" kitobi</li><li>"Flowgorithm: dasturlash uchun 0-qadam" kitobi</li><li>"Tonggi 4:30" — 30 kunlik kundalik</li></ul></div></div>
+<div class="gal g3"><figure><img src="img/sovgalar/7-atom-odatlar.jpg" alt="Atom odatlar" loading="lazy" width="640" height="640"><figcaption>Atom odatlar</figcaption></figure><figure><img src="img/sovgalar/7-flowgorithm.jpg" alt="Flowgorithm" loading="lazy" width="640" height="640"><figcaption>Flowgorithm</figcaption></figure><figure><img src="img/sovgalar/7-tonggi-430.jpg" alt="Tonggi 4:30" loading="lazy" width="640" height="640"><figcaption>Tonggi 4:30</figcaption></figure></div>
 </div>
 <h3 style="font-size:26px;font-weight:900;font-style:italic;margin-top:48px">Botdagi yutuqlar</h3>
 <p class="lead" style="margin-top:8px">Har bir ishtirokchi yo'l davomida nishonlar yig'adi. Ular botdagi profilingizda ko'rinadi.</p>
@@ -250,7 +279,7 @@ footer a{color:#fff;font-weight:700}
 <details><summary>Bir kun o'tkazib yuborsam nima bo'ladi?</summary><p>O'sha kunga ball olmaysiz, ertasi kuni davom etasiz. Faqat ketma-ket 3 kun umuman hisobot yubormasangiz, marafondan chiqasiz.</p></details>
 <details><summary>Hisobotni qanday yuboraman?</summary><p>Botdagi "Hisobot yuborish" tugmasini bosing va odatni tanlang. Ba'zilariga jonli rasm, ba'zilariga skrinshot yoki qisqa matn kerak — bot o'zi so'raydi.</p></details>
 <details><summary>Start oldidan to'plagan ballarim qoladimi?</summary><p>Yo'q. Dushanbagacha bot sinov rejimida ishlaydi, 14-dekabr kuni hammaning bali 0 dan boshlanadi.</p></details>
-<details><summary>Sertifikat kimlarga beriladi?</summary><p>Sovg'a va sertifikat faqat umumiy reytingdagi top-3 ga beriladi. Qolganlar botda yutuqlar yig'adi.</p></details>
+<details><summary>Sertifikat kimlarga beriladi?</summary><p>Top-3 talikka sovg'alar va sertifikat, marafonni oxirigacha yetkazgan 7 ishtirokchiga kitob sovg'a qilinadi. Hamma botda yutuqlar yig'adi.</p></details>
 <details><summary>Marafon tugagach nima bo'ladi?</summary><p>Oxirigacha yetganlar bir jamoa bo'lib qoladi: marafonlar muntazam davom etadi va birgalikda oflayn tadbirlar o'tkaziladi.</p></details>
 <details><summary>AI maslahatchi nima qiladi?</summary><p>Odatlar, erta turish, kitob tanlash va motivatsiya bo'yicha savollarga o'zbek tilida qisqa javob beradi.</p></details>
 </div>
